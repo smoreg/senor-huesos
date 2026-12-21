@@ -1,0 +1,11 @@
+Señor Huesos
+Copyright (c) 2026 Señor Huesos contributors
+
+Parts of this software (2D transform math, skeleton pose evaluation, two-bone IK, the
+interpretation of the skeleton JSON format) are derived from Rigby2D
+(https://github.com/jaisurya-dev-art/rigby2d), Copyright (c) 2026 jaisurya-dev-art,
+licensed under the MIT License or the Apache License 2.0, at your option. Files with
+derived code say so in their header.
+
+Rigby2D is a trademark of the Rigby2D project. Señor Huesos is not affiliated with or
+endorsed by the Rigby2D project.

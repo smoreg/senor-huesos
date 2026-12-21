@@ -1,0 +1,6 @@
+/huesos
+/bin/
+*.test
+.DS_Store
+# tests against pictures that are not part of the repository
+private_test.go

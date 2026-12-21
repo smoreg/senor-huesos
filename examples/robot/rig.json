@@ -1,0 +1,34 @@
+[
+ {"op": "add_bone", "name": "body", "from": [300, 468], "to": [300, 306]},
+ {"op": "add_bone", "name": "head", "parent": "body", "from": [300, 300], "to": [304, 180]},
+ {"op": "add_bone", "name": "antenna", "parent": "head", "from": [282, 190], "to": [262, 120]},
+
+ {"op": "add_bone", "name": "upper_arm_far", "parent": "body", "from": [324, 326], "to": [310, 408]},
+ {"op": "add_bone", "name": "forearm_far", "parent": "upper_arm_far", "from": [310, 408], "to": [336, 482]},
+ {"op": "add_bone", "name": "hand_far", "parent": "forearm_far", "from": [336, 482], "to": [348, 514]},
+ {"op": "add_bone", "name": "thigh_far", "parent": "body", "from": [326, 462], "to": [336, 586]},
+ {"op": "add_bone", "name": "shin_far", "parent": "thigh_far", "from": [336, 586], "to": [324, 694]},
+ {"op": "add_bone", "name": "foot_far", "from": [324, 694], "to": [374, 728]},
+
+ {"op": "add_bone", "name": "upper_arm_near", "parent": "body", "from": [300, 330], "to": [286, 412]},
+ {"op": "add_bone", "name": "forearm_near", "parent": "upper_arm_near", "from": [286, 412], "to": [312, 486]},
+ {"op": "add_bone", "name": "hand_near", "parent": "forearm_near", "from": [312, 486], "to": [324, 518]},
+ {"op": "add_bone", "name": "thigh_near", "parent": "body", "from": [300, 468], "to": [310, 592]},
+ {"op": "add_bone", "name": "shin_near", "parent": "thigh_near", "from": [310, 592], "to": [298, 700]},
+ {"op": "add_bone", "name": "foot_near", "from": [298, 700], "to": [348, 734]},
+
+ {"op": "add_part", "name": "arm_far", "image": "parts/arm_far.png", "bone": "upper_arm_far", "weights": ["upper_arm_far", "forearm_far"]},
+ {"op": "add_part", "name": "hand_far", "image": "parts/hand_far.png", "bone": "hand_far"},
+ {"op": "add_part", "name": "leg_far", "image": "parts/leg_far.png", "bone": "thigh_far", "weights": ["thigh_far", "shin_far"]},
+ {"op": "add_part", "name": "boot_far", "image": "parts/boot_far.png", "bone": "foot_far"},
+ {"op": "add_part", "name": "leg_near", "image": "parts/leg_near.png", "bone": "thigh_near", "weights": ["thigh_near", "shin_near"]},
+ {"op": "add_part", "name": "boot_near", "image": "parts/boot_near.png", "bone": "foot_near"},
+ {"op": "add_part", "name": "antenna", "image": "parts/antenna.png", "bone": "antenna"},
+ {"op": "add_part", "name": "head", "image": "parts/head.png", "bone": "head"},
+ {"op": "add_part", "name": "body", "image": "parts/body.png", "bone": "body"},
+ {"op": "add_part", "name": "arm_near", "image": "parts/arm_near.png", "bone": "upper_arm_near", "weights": ["upper_arm_near", "forearm_near"]},
+ {"op": "add_part", "name": "hand_near", "image": "parts/hand_near.png", "bone": "hand_near"},
+
+ {"op": "ik", "name": "leg_far", "bones": ["thigh_far", "shin_far"], "target": "foot_far"},
+ {"op": "ik", "name": "leg_near", "bones": ["thigh_near", "shin_near"], "target": "foot_near"}
+]

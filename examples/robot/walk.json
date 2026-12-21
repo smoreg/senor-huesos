@@ -1,0 +1,41 @@
+[
+ {"op": "anim", "name": "walk"},
+ {"op": "clip", "anim": "walk", "frames": 16, "fps": 16, "loop": true, "cell": 400, "feet": 380, "scale": 0.55, "events": {"step": [0, 8]}},
+
+ {"op": "pose", "anim": "walk", "frame": 0, "bones": {
+  "body": {"move": [0, 8], "rotate": -5}, "head": {"rotate": 4},
+  "foot_near": {"at": [372, 694], "rotate": 18}, "foot_far": {"at": [254, 673], "rotate": -28},
+  "upper_arm_near": {"rotate": -30}, "forearm_near": {"rotate": 8},
+  "upper_arm_far": {"rotate": 26}, "forearm_far": {"rotate": 24}}},
+ {"op": "pose", "anim": "walk", "frame": 2, "bones": {
+  "body": {"move": [0, 13]},
+  "foot_near": {"at": [336, 700], "rotate": 0}, "foot_far": {"at": [262, 638], "rotate": -52}}},
+ {"op": "pose", "anim": "walk", "frame": 4, "bones": {
+  "body": {"move": [0, 2], "rotate": -3}, "head": {"rotate": 2},
+  "foot_near": {"at": [300, 700], "rotate": 0}, "foot_far": {"at": [322, 632], "rotate": -22},
+  "upper_arm_near": {"rotate": 0}, "forearm_near": {"rotate": 16},
+  "upper_arm_far": {"rotate": 2}, "forearm_far": {"rotate": 16}}},
+ {"op": "pose", "anim": "walk", "frame": 6, "bones": {
+  "body": {"move": [0, -1]},
+  "foot_near": {"at": [264, 688], "rotate": -14}, "foot_far": {"at": [384, 660], "rotate": 10}}},
+ {"op": "pose", "anim": "walk", "frame": 8, "bones": {
+  "body": {"move": [0, 8], "rotate": -5}, "head": {"rotate": 4},
+  "foot_near": {"at": [228, 679], "rotate": -28}, "foot_far": {"at": [398, 688], "rotate": 18},
+  "upper_arm_near": {"rotate": 24}, "forearm_near": {"rotate": 24},
+  "upper_arm_far": {"rotate": -26}, "forearm_far": {"rotate": 8}}},
+ {"op": "pose", "anim": "walk", "frame": 10, "bones": {
+  "body": {"move": [0, 13]},
+  "foot_near": {"at": [236, 644], "rotate": -52}, "foot_far": {"at": [362, 694], "rotate": 0}}},
+ {"op": "pose", "anim": "walk", "frame": 12, "bones": {
+  "body": {"move": [0, 2], "rotate": -3}, "head": {"rotate": 2},
+  "foot_near": {"at": [296, 638], "rotate": -22}, "foot_far": {"at": [326, 694], "rotate": 0},
+  "upper_arm_near": {"rotate": 0}, "forearm_near": {"rotate": 16},
+  "upper_arm_far": {"rotate": 2}, "forearm_far": {"rotate": 16}}},
+ {"op": "pose", "anim": "walk", "frame": 14, "bones": {
+  "body": {"move": [0, -1]},
+  "foot_near": {"at": [358, 666], "rotate": 10}, "foot_far": {"at": [290, 682], "rotate": -14}}},
+ {"op": "copy_pose", "anim": "walk", "from_frame": 0, "to_frame": 16},
+
+ {"op": "smooth", "anim": "walk"},
+ {"op": "spring", "anim": "walk", "bones": ["antenna"], "swings": 1.6, "damping": 0.2}
+]
